@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#f4f6f4">
+<meta name="apple-mobile-web-app-title" content="毎日20分">
+<title>毎日20分トレーニング</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app"></main>
+<nav id="tabs" aria-label="画面の切り替え" hidden>
+  <button data-tab="today">今日</button><button data-tab="cal">カレンダー</button><button data-tab="log">記録</button>
+</nav>
+<section id="sheet" class="full" role="dialog" aria-modal="true" aria-label="詳細" hidden><div></div></section>
+<section id="play" class="full" role="dialog" aria-modal="true" aria-label="運動中" hidden><div></div></section>
+<noscript>このアプリを使うには、JavaScriptを有効にしてください。</noscript>
+<script src="data.js"></script><script src="logic.js"></script><script src="player.js"></script><script src="app.js"></script>
+</body>
+</html>
